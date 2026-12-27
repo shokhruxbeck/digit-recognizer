@@ -17,6 +17,8 @@ A CNN trained in PyTorch that recognizes handwritten digits (0–9) **live in yo
 Input 1×8×8 → Conv(16) + BatchNorm + ReLU → MaxPool → Conv(32) + BatchNorm + ReLU → MaxPool → Flatten (128) → Linear (10).
 Trained on `sklearn.datasets.load_digits` with pixels divided by 16.
 
+**Credit:** Model and training code follow a Najot Ta'lim lesson. The ONNX export and browser demo were added for this project.
+
 ## How it works
 
 1. **Train** the CNN in PyTorch and save the weights (`digits_cnn.pt`).
